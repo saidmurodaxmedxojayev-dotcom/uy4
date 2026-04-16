@@ -1,0 +1,245 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+body{
+    margin: 0 auto;
+    max-width: 100%;
+    width: 75%;
+   
+    
+
+}
+.rasm{
+       background: url(photo_2026-04-15_15-47-02.jpg) no-repeat center/cover;
+       width: 100%;
+    
+
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+}
+ul{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+li{
+    padding: 20px;
+    color: black;
+  
+}
+li:hover{
+    color: white;
+    background-color: rgb(200, 210, 0);
+      transition: 0.6s;
+      border-radius: 15px;
+    a{
+        color: white;
+    }
+}
+.h1{
+    font-size: 45px;
+    color: rgb(200, 210, 0);
+}
+.orta1{
+    height: 300px;
+    width: 300px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+.y1{
+    color: rgb(107, 107, 107);
+}
+.orta2{
+    display: flex;
+    align-items: center;
+  
+    justify-content: space-between;
+    margin: 70px 0px;
+}
+.a1{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.a2{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+
+}
+.e1{
+    display: flex;
+    align-items: center;
+    border-radius: 15px;
+    justify-content: center;
+    border: 3px solid rgb(96, 96, 96);
+    padding: 3px;
+    transition: 0.3s;
+}
+.o1{
+    border-radius: 17px;
+}
+.e1:hover{
+    border-color: rgb(200, 210, 0);
+}
+footer{
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 100px 0px 50px 0px;
+}
+p:nth-child(5){
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
